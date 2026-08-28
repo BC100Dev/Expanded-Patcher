@@ -47,3 +47,21 @@ verifiable store.
 EP was not retrofitted from an era before the Play Integrity API existed. It was built
 with the current Android landscape in mind, which means fewer surprises as Google keeps
 tightening the screws.
+
+## AI Disclosure
+Parts of this project were developed with the assistance of AI tools, including but not
+limited to ChatGPT and Claude. This covers areas such as drafting documentation,
+brainstorming features and accelerating certain parts of the development process.
+
+All AI generated output has been reviewed, adjusted and intentionally integrated by the
+developer. AI assistance does not replace authorship, it is a tool in the workflow like
+any other. This disclosure exists in the interest of full transparency with the community.
+
+ChatGPT has been used to generate the app icon. If it weren't for me that sucks in making
+actual good assets that don't suck, I would genuinely leave ChatGPT alone on this one.
+Claude is being used to speed up the development process and to fix bugs, specifically
+Sonnet 4.6, despite it sucking balls.
+
+I may or may not remake the app icon myself, since I have my own drawing tablet, but as
+a quick app icon, I let ChatGPT make one quickly. Sorry for the anti-AI people that I'm
+using these clankers btw.
