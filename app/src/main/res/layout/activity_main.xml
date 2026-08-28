@@ -12,20 +12,107 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/colorPrimary"
-        android:theme="@style/AppTheme.AppBarOverlay"/>
+        android:theme="@style/AppTheme.AppBarOverlay" />
+
+    <ListView
+        android:background="#191919"
+        android:id="@+id/app_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:weightSum="1"
-        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        android:layout_gravity="bottom"
+        android:background="#4D4D4D"
+        android:orientation="horizontal"
+        android:paddingBottom="24dp">
 
-        <TextView
-            android:id="@+id/sample_text"
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <net.bc100dev.exppatch.ui.wdg.IconLabelView
+            android:id="@+id/btm_settings"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Hello World!" />
+            android:padding="10dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            app:ilv_clickColor="#787878"
+            app:ilv_hoverColor="#454545"
+            app:ilv_icon="@drawable/action_settings"
+            app:ilv_iconPadding="4dp"
+            app:ilv_iconSize="24dp"
+            app:ilv_text="@string/main_btm_action_settings"
+            app:ilv_textColor="#000" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <net.bc100dev.exppatch.ui.wdg.IconLabelView
+            android:id="@+id/btm_app_list"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            app:ilv_clickColor="#787878"
+            app:ilv_hoverColor="#454545"
+            app:ilv_icon="@drawable/action_appmenu"
+            app:ilv_iconPadding="4dp"
+            app:ilv_iconSize="24dp"
+            app:ilv_text="@string/main_btm_action_apps"
+            app:ilv_textColor="#000" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <net.bc100dev.exppatch.ui.wdg.IconLabelView
+            android:id="@+id/btm_backups"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            app:ilv_clickColor="#787878"
+            app:ilv_hoverColor="#454545"
+            app:ilv_icon="@drawable/action_backups"
+            app:ilv_iconPadding="4dp"
+            app:ilv_iconSize="24dp"
+            app:ilv_text="@string/main_btm_action_backup"
+            app:ilv_textColor="#000" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <net.bc100dev.exppatch.ui.wdg.IconLabelView
+            android:id="@+id/btm_builder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            app:ilv_clickColor="#787878"
+            app:ilv_hoverColor="#454545"
+            app:ilv_icon="@drawable/action_rebuild"
+            app:ilv_iconPadding="4dp"
+            app:ilv_iconSize="24dp"
+            app:ilv_text="@string/main_btm_action_builder"
+            app:ilv_textColor="#000" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
 
     </LinearLayout>
 

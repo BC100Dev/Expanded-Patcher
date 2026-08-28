@@ -4,7 +4,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.view.WindowCompat;
 
 import android.os.Bundle;
+import android.view.View;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import net.bc100dev.exppatch.databinding.ActivityMainBinding;
 
@@ -31,13 +33,15 @@ public class MainActivity extends AppCompatActivity {
     private void init() {
         // Required call (sadly)
         binding.actionBar.attachToActivity(this);
-
-        TextView tv = binding.sampleText;
-        tv.setText(stringFromJNI());
+        binding.btmAppList.setOnClickListener((v) -> btmActionPerform(binding.btmAppList));
+        binding.btmSettings.setOnClickListener((v) -> btmActionPerform(binding.btmSettings));
+        binding.btmBackups.setOnClickListener((v) -> btmActionPerform(binding.btmBackups));
+        binding.btmBuilder.setOnClickListener((v) -> btmActionPerform(binding.btmBuilder));
     }
 
     private void startup() {
     }
 
-    public native String stringFromJNI();
+    private void btmActionPerform(View v) {
+    }
 }

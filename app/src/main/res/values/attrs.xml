@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="IconLabelView">
+        <attr name="ilv_icon" format="reference" />
+        <attr name="ilv_text" format="reference|string" />
+        <attr name="ilv_iconSize" format="dimension" />
+        <attr name="ilv_textColor" format="color" />
+        <attr name="ilv_iconPadding" format="dimension" />
+        <attr name="ilv_hoverColor" format="color" />
+        <attr name="ilv_clickColor" format="color" />
+    </declare-styleable>
+
+</resources>

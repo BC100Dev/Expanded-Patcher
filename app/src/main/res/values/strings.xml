@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Expanded Patcher</string>
+
+    <string name="main_btm_action_settings">Settings</string>
+    <string name="main_btm_action_apps">App List</string>
+    <string name="main_btm_action_backup">Backups</string>
+    <string name="main_btm_action_builder">Builder</string>
 </resources>
