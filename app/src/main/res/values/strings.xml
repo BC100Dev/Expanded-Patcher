@@ -5,4 +5,7 @@
     <string name="main_btm_action_apps">App List</string>
     <string name="main_btm_action_backup">Backups</string>
     <string name="main_btm_action_builder">Builder</string>
+
+    <string name="app_item_no_patches">Nothing to patch here.</string>
+    <string name="app_item_entry_new">NEW</string>
 </resources>
